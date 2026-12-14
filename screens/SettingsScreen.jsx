@@ -264,7 +264,8 @@ export default function SettingsScreen() {
         </View>
 
         <Text style={styles.itemDescription}>
-          System mode follows your device appearance setting.
+          System mode follows your device appearance settings. Light and Dark
+          modes override system settings.
         </Text>
 
         <Text style={styles.itemTitle}>Accent color</Text>
