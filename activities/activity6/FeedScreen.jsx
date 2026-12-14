@@ -17,7 +17,7 @@ export default function FeedScreen() {
         <Text style={styles.title}>Welcome, {displayName}!</Text>
 
         <Text style={styles.description}>
-          Your profile is shared with the Settings tab.
+          Your Profile Is Shared With The Settings Tab.
         </Text>
 
         <View style={styles.card}>
