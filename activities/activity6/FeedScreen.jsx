@@ -43,7 +43,7 @@ export default function FeedScreen() {
         </Pressable>
 
         <Text style={styles.status} accessibilityLiveRegion="polite">
-          {saving ? "Saving..." : "Edit your profile in Settings."}
+          {saving ? "Saving..." : "Edit Your Profile In Settings."}
         </Text>
       </View>
     </ScrollView>
