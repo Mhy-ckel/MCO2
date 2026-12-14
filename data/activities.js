@@ -20,7 +20,8 @@ export const activities = [
   {
     number: 7,
     title: "Persistent Notes",
-    description: "Create, edit, and delete notes saved locally on your device.",
+    description:
+      "Create, edit, and delete notes saved locally on your device/storage.",
     route: "Activity7",
     color: "#047857",
     background: "#D1FAE5",
