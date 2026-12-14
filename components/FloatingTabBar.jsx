@@ -403,7 +403,7 @@ const createStyles = (colors, insets) =>
     },
     tabLabel: {
       fontSize: 10,
-      fontWeight: "601",
+      fontWeight: "600",
       letterSpacing: 0.2,
     },
   });
